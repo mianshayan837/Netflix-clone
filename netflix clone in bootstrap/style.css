@@ -1,0 +1,297 @@
+@media screen and (min-width:1024px){ 
+}
+*{
+    margin: 0px;
+    padding: 0px;
+}
+   body {
+      background-color: black;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    }
+
+    .main {
+      background-image: url("images/b.jpg");
+      background-position: center center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      height: 644px;
+      position: relative;
+    }
+
+    .main::before {
+      content: "";
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      background-color: black;
+      opacity: 0.69;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    .nav-custom {
+      z-index: 2;
+      position: relative;
+    }
+
+    .nav-custom img {
+      width: 141px;
+    }
+
+    .hero {
+      position: relative;
+      z-index: 2;
+      height: calc(100% - 100px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: white;
+      text-align: center;
+      padding: 0 20px;
+      gap: 20px;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .hero h2 {
+      font-size: 3.5rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+      margin-bottom: 0;
+    }
+
+    .hero-buttons input {
+        height: auto;
+        width: 30%;
+      padding: 18px 104px 9px 17px;
+      background-color: rgba(23, 23, 23, 0.7);
+      border: 1px solid rgba(246, 238, 238, 0.5);
+      color: white;
+    }
+
+    .hero-buttons .btn {
+      font-size: 1.2rem;
+      padding: 12px 24px;
+    }
+
+    .separation {
+      height: 7px;
+      background-color: rgb(46, 44, 44);
+    }
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+  
+
+    .secImg img {
+      width: 100%;
+      height: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+
+    .secImg video {
+      position: absolute;
+      top: 20%;
+      left: 13%;
+      width: 73%;
+      height: 60%;
+      z-index: 0;
+    }
+
+    .first {
+      background-color: black;
+      color: white;
+      padding: 60px 0;
+    }
+
+    .first span:first-child {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .first span:last-child {
+      display: block;
+      margin-top: 15px;
+      font-size: 1.2rem;
+    }
+
+
+.faq h2 {
+    margin-top: 20px;
+    color: #ffffff;
+    text-align: center;
+    font-size: 48px;
+}
+
+.accordion-item{
+    background: black;
+    color: white;
+    padding: 34px;
+}
+
+.accordion-button{
+    color: white;
+    background-color: rgb(40 39 39);
+}
+.accordion-button:not(.collapsed){
+        color: #ffffff;
+    background-color: rgb(61, 59, 59);
+    box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .125)
+}
+.accordion-button::after {
+  filter: brightness(0) invert(1); /* This makes the arrow white */
+}
+.accordion-body {
+  background-color: #fff;
+  color: #000;
+}
+.accordion-item {
+    transition: all 1s ease-out;
+    font-size: 24px;
+    padding: 24px;
+    max-width: 72vw;
+    margin: -28px auto;
+    cursor: pointer;
+}
+
+footer {
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 60vw;
+    margin: auto;
+    padding: 60px;
+}
+
+footer .question {
+    padding: 34px 0;
+    text-decoration: underline;
+color: rgba(255, 255, 255, 0.7);
+}
+
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+
+
+
+@media screen and (max-width: 1300px) {
+
+    nav{
+        max-width: 90vw;
+    }
+
+    .first {
+        flex-wrap: wrap;
+    }
+
+    .secImg img {
+        width: 305px;
+    }
+
+    .secImg video {
+        width: 305px;
+    }
+
+    .hero h1 {
+        font-size: 70px;
+    }
+
+    .hero h2 {
+        font-size: 70px;
+    }
+
+    .hero p {
+        font-size: 25px;
+    }
+
+    .hero-buttons  {
+        
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .faq h2 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    footer {
+        max-width: 90vw;
+        padding: 75px 0;
+    }
+
+    .footer-item{
+        align-items: center;
+    }
+ 
+
+}
+
+
+
+@media screen and (max-width: 1300px) {
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
+
+
+.footer a {
+    font-size: 14px;
+    color:
+rgba(255, 255, 255, 0.7);
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}   
+
+@media screen and (max-width: 775px) {
+ .hero h1{
+        font-size: 2rem;
+      font-weight: 500;
+    }
+    .hero h2{
+         font-size: 2rem;
+      font-weight: 500;
+    }
+    .hero-buttons input{
+         height: auto;
+        width: 30%;
+      padding: 18px 104px 9px 17px;
+    }
+      .hero-buttons .btn {
+      font-size: 1rem;
+      padding: 6px 12px;
+    }
+
+}
